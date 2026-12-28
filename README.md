@@ -35,7 +35,3 @@ QMAC writes the `NetworkAddress` value to the adapter's driver key under `HKLM\S
 ## Disclaimer
 
 Only use this on devices and networks you own or have permission to use.
-
-## License
-
-[MIT](LICENSE)
