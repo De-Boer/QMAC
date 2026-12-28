@@ -11,10 +11,11 @@ The only MAC-Spoofer you need.
 
 ## Usage
 
-1. Run `QMAC.exe` and accept the administrator prompt.
-2. Select your adapter.
-3. Click **Random** (or type an address) and then **Apply**. Your connection drops for a few seconds.
-4. Click **Restore original** to go back to the factory address.
+1. Double click `build.bat` (if you didn't download the `QMAC.exe`)
+2. Run `QMAC.exe` and accept the administrator prompt.
+3. Select your adapter.
+4. Click **Random** (or type an address) and then **Apply**. Your connection drops for a few seconds.
+5. Click **Restore original** to go back to the factory address.
 
 The new address survives reboots until you restore it.
 
