@@ -11,7 +11,7 @@ The only MAC-Spoofer you need.
 
 ## Usage
 
-1. Double click `build.bat` (if you didn't download the `QMAC.exe`)
+1. Double click `build.cmd` (if you didn't download the `QMAC.exe`)
 2. Run `QMAC.exe` and accept the administrator prompt.
 3. Select your adapter.
 4. Click **Random** (or type an address) and then **Apply**. Your connection drops for a few seconds.
